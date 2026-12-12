@@ -70,4 +70,5 @@ Read the full technical breakdown of design trade-offs, security hardening, and 
 ## Contact
 
 Interested in the architecture, private licensing, or collaboration?  
-Reach out via **[Your Email / LinkedIn / X Link]**.
+Reach out via https://th.linkedin.com/in/montreejf50
+

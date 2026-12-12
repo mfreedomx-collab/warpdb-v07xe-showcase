@@ -9,8 +9,9 @@
 
 ## Demo
 
-<!-- Replace with your 70-second demo video link or GIF -->
-[![WarpDB V07XE Demo](https://img.shields.io/badge/WATCH_DEMO-70s_Walkthrough-00f3ff?style=for-the-badge)](YOUR_VIDEO_LINK_HERE)
+[![WarpDB V07XE Live Demo](https://img.youtube.com/vi/Bh-Tm4_FaQ0/maxresdefault.jpg)](https://youtu.be/Bh-Tm4_FaQ0)
+
+*Click the thumbnail above to watch the 2-minute live walkthrough on YouTube (running on Intel Core i7-7700 / GTX 1050 Ti 4GB).*
 
 ---
 
